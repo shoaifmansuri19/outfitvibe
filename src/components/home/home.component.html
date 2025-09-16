@@ -1,0 +1,25 @@
+<link
+  href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap"
+  rel="stylesheet"
+/>
+
+<div class="page-container">
+  <header class="header">
+    <div class="logo">
+      <img src="assets/logo.png" alt="OutfitVibe Logo" />
+      <span class="premium-text">OutfitVibe</span>
+    </div>
+    <div class="cart">🛒</div>
+  </header>
+
+  <div class="products-container">
+    <div class="products-container">
+      <div class="product-card" *ngFor="let product of products">
+        <img [src]="product.image" alt="" loading="lazy" />
+        <a href="{{ product.url }}" target="_blank">
+          <button>See Details</button>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

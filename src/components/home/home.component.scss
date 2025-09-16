@@ -1,0 +1,202 @@
+/* 🔹 Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+
+  display: flex;
+  justify-content: center; /* horizontally center */
+}
+
+/* 🔹 Page Wrapper */
+.page-container {
+  width: 100%;
+  max-width: 1200px; /* fix max width */
+  margin: 0 auto;
+}
+
+/* 🔹 Header 2c2c54/ Navbar */
+.header {
+  width: 100%;
+  background: honeydew; /* dark elegant */
+  color: white;
+  padding: 15px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+/* 🔹 Logo with Image + Brand */
+.header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header .logo img {
+  height: 40px;
+  width: auto;
+  border-radius: 6px;
+}
+.header .logo span {
+  font-family: "Cinzel", serif; /* premium font */
+  font-weight: 600; /* semi-bold */
+  font-size: 2rem;
+  letter-spacing: 2px; /* thoda zyada spacing */
+  color: #1a1a1a;
+  text-transform: uppercase;
+  font-style: normal;
+  /* optional subtle shadow for luxury feel */
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+/* 🔹 Navbar Links */
+.header .nav-links a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 1rem;
+  transition: color 0.3s, border-bottom 0.3s;
+  border-bottom: 2px solid transparent;
+}
+
+.header .nav-links a:hover {
+  color: #f1c40f;
+  border-bottom: 2px solid #f1c40f;
+}
+
+/* 🔹 Cart Icon */
+.header .cart {
+  font-size: 1.4rem;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.header .cart:hover {
+  color: #f1c40f;
+}
+
+/* 🔹 Responsive Navbar */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+  .nav-links {
+    margin: 8px 0;
+  }
+  .nav-links a {
+    display: inline-block;
+    margin: 5px 10px;
+  }
+}
+
+/* 🔹 Product Container */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsive */
+  gap: 25px;
+  padding: 10px;
+}
+
+/* 🔹 Product Card */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  padding: 18px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  // box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  height: 250px; /* fixed height for all images */
+}
+
+.product-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* 🔹 Button */
+button {
+  background: #2c2c54;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin-top: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #474787;
+}
+
+.premium-text {
+}
+
+/* 🔹 Responsive Navbar Fix for Mobile */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: row; /* keep row layout */
+    flex-wrap: wrap; /* allow wrapping if needed */
+    justify-content: space-between; /* logo left, cart right */
+    align-items: center;
+    padding: 10px 15px;
+  }
+
+  .header .logo {
+    flex: 1; /* take available space */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header .nav-links {
+    flex-basis: 100%; /* nav links take full row */
+    text-align: center;
+    margin: 8px 0;
+    order: 2; /* place below logo */
+  }
+
+  .header .cart {
+    order: 1; /* cart stays on same row as logo */
+  }
+
+  .nav-links a {
+    display: inline-block;
+    margin: 5px 10px;
+  }
+}
